@@ -1,3 +1,8 @@
+## Audience
+young children aged around 6-8 years old
+• Curious 
+• Imaginative
+• Passionate
 ## Game Play Description
 Firstly, participants will be invited to stand on one edge of the big mat.  
 • Step on a mat randomly
