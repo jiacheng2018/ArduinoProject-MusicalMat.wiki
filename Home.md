@@ -1,5 +1,6 @@
 ## Game Play Description
-Step on a mat randomly
+Firstly, participants will be invited to stand on one edge of the big mat.  
+• Step on a mat randomly
 • Listen to the sound <br/>
 • Recognize which musical instrument produces the sound <br/>
 • One foot to step on other adjacent square randomly <br/>
